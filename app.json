@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Sip",
+    "slug": "sip",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#FDF6EC",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sip.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FDF6EC"
+      },
+      "package": "com.sip.app"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Sip이 음료 사진을 추가하기 위해 사진 앱에 접근합니다.",
+          "cameraPermission": "Sip이 음료 사진을 찍기 위해 카메라에 접근합니다."
+        }
+      ]
+    ],
+    "scheme": "sip",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
